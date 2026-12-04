@@ -1,7 +1,7 @@
 ︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵
 
+<img width="1226" height="1226" alt="Untitled50_20261204164207" src="https://github.com/user-attachments/assets/4a7efa23-40da-44af-906e-46fbea1d991c" />
 
-<img width="736" height="662" alt="Untitled47_20261125163542" src="https://github.com/user-attachments/assets/93284017-62b2-4b4c-9a0e-550395759960" />
+˚. ֺ 🌷꒷꒦　“ you want… me? … haha…HAHA YAY!!! HAHAHA!!! ”
 
-
-˚ .  ๋ ⭑ toGETHER .
+. finishing this later
